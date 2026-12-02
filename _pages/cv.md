@@ -13,9 +13,9 @@ redirect_from:
 
 Education
 ======
-* **Ph.D. in Computer Science and Engineering**, The Ohio State University, Aug. 2023 – present
+* **Ph.D. in Computer Science and Engineering**, The Ohio State University, Aug. 2023 – Dec. 2028 (expected)
   * Advisor: [Andrew Perrault](https://aperrault.github.io/)
-  * GPA: 3.85/4.0
+  * GPA: 3.78/4.0
 * **B.Sc. in Electrical Engineering**, University of Tehran, Sep. 2018 – June 2023
   * Best Undergraduate Project Award, School of Electrical and Computer Engineering
   * GPA: 3.77/4.0
@@ -23,10 +23,9 @@ Education
 Research Experience
 ======
 * **Graduate Research: LLM Alignment and RL Post-Training**, The Ohio State University, Aug. 2023 – present
-  * Evaluating the behavioral effects of safety training on LLM agents in autonomous, multi-agent environments.
-  * Built and ran LLM fine-tuning and RL post-training pipelines end to end; developing constrained optimization methods for multi-objective RLHF that enforce per-objective performance thresholds instead of fixed reward weights.
-  * Training LLMs with self-play RL on stochastic games, studying transfer to general reasoning and credit assignment under chance.
-  * Studying how RL and supervised fine-tuning shift persona and trait representations in LLMs.
+  * Evaluating how post-training, and safety training in particular, changes LLM behavior, from strategic decision-making in games to the actions of autonomous agents in multi-agent environments.
+  * Developing constrained optimization methods for multi-objective RLHF that enforce per-objective performance thresholds instead of fixed reward weights; designing the reward objectives and running fine-tuning, RL post-training, and evaluation end to end.
+  * Using interpretability methods to study how RL and supervised fine-tuning shift persona and trait representations in LLMs.
 
 Publications
 ======
